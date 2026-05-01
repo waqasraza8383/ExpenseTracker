@@ -1,0 +1,75 @@
+/* Main container */
+.app-container {
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+/* Title */
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Form */
+.expanse-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Inputs */
+.expanse-form input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+}
+
+.expanse-form input:focus {
+  border-color: #007bff;
+}
+
+/* Button */
+.expanse-form button {
+  padding: 10px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.expanse-form button:hover {
+  background: #0056b3;
+}
+
+/* Total */
+.total {
+  margin-top: 20px;
+  text-align: center;
+  color: #333;
+}
+
+/* Expense list */
+.expense-list {
+  margin-top: 15px;
+}
+
+/* Each item */
+.expense-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  background: #f5f5f5;
+  border-radius: 5px;
+  margin-bottom: 8px;
+}
+.no-expense{
+  text-align: center;
+  color: #888;
+}
